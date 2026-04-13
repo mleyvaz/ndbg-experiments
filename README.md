@@ -4,9 +4,10 @@ Reproducible experiments for the paper:
 
 > **Neutrosophic Decision Boundary Geometry: Smarandache Geometry, Paraconsistent Assessment, and Geometric Interpretability of ML Classifiers**
 >
-> Leyva-Vázquez, M. Y., González-Caballero, E., & Smarandache, F.
+> Maikel Leyva-Vázquez1, Erick González-Caballero2, Lorenzo Cevallos-Torres3, Cristian Cornejo Gaete4* and Florentin Smarandache5
+
 >
-> ICASI 2026 — Taylor & Francis
+> ICASI 2026 
 
 ## Requirements
 
